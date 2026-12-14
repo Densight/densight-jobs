@@ -1,60 +1,61 @@
 period,compared_with,dimension,key,this_period,previous_period,change,comparable
-2026-12-11,2026-12-04,Country,Bahrain,3,3,0,yes
-2026-12-11,2026-12-04,Country,Oman,1,2,-1,yes
-2026-12-11,2026-12-04,Country,Pakistan,19,37,-18,yes
-2026-12-11,2026-12-04,Country,Qatar,7,4,3,yes
-2026-12-11,2026-12-04,Country,Saudi Arabia,10,26,-16,yes
-2026-12-11,2026-12-04,Country,UAE,43,47,-4,yes
-2026-12-11,2026-12-04,Role type,AI & ML Engineering,29,46,-17,yes
-2026-12-11,2026-12-04,Role type,AI Academia,2,2,0,yes
-2026-12-11,2026-12-04,Role type,"AI Product, Strategy & Leadership",14,14,0,yes
-2026-12-11,2026-12-04,Role type,AI Research & Science,13,20,-7,yes
-2026-12-11,2026-12-04,Role type,AI Solutions & Consulting,11,23,-12,yes
-2026-12-11,2026-12-04,Role type,AI Specialist (general),14,14,0,yes
-2026-12-11,2026-12-04,Skill,A/B testing,7,12,-5,yes
-2026-12-11,2026-12-04,Skill,AWS,15,28,-13,yes
-2026-12-11,2026-12-04,Skill,Agents,31,66,-35,yes
-2026-12-11,2026-12-04,Skill,Arabic NLP,0,3,-3,yes
-2026-12-11,2026-12-04,Skill,Azure,11,27,-16,yes
-2026-12-11,2026-12-04,Skill,C++,1,2,-1,yes
-2026-12-11,2026-12-04,Skill,CUDA,1,2,-1,yes
-2026-12-11,2026-12-04,Skill,Computer vision,5,22,-17,yes
-2026-12-11,2026-12-04,Skill,Databricks,4,6,-2,yes
-2026-12-11,2026-12-04,Skill,Deep learning,6,11,-5,yes
-2026-12-11,2026-12-04,Skill,Docker,7,12,-5,yes
-2026-12-11,2026-12-04,Skill,FastAPI,4,5,-1,yes
-2026-12-11,2026-12-04,Skill,Fine-tuning,1,10,-9,yes
-2026-12-11,2026-12-04,Skill,Flask,1,2,-1,yes
-2026-12-11,2026-12-04,Skill,GCP,6,18,-12,yes
-2026-12-11,2026-12-04,Skill,Generative AI,16,53,-37,yes
-2026-12-11,2026-12-04,Skill,Git,7,7,0,yes
-2026-12-11,2026-12-04,Skill,Hugging Face,1,2,-1,yes
-2026-12-11,2026-12-04,Skill,Keras,1,1,0,yes
-2026-12-11,2026-12-04,Skill,Kubernetes,6,11,-5,yes
-2026-12-11,2026-12-04,Skill,LLMs,24,52,-28,yes
-2026-12-11,2026-12-04,Skill,LangChain,5,13,-8,yes
-2026-12-11,2026-12-04,Skill,LlamaIndex,1,7,-6,yes
-2026-12-11,2026-12-04,Skill,MLOps,6,25,-19,yes
-2026-12-11,2026-12-04,Skill,Machine learning,17,50,-33,yes
-2026-12-11,2026-12-04,Skill,NLP,5,13,-8,yes
-2026-12-11,2026-12-04,Skill,NumPy,3,4,-1,yes
-2026-12-11,2026-12-04,Skill,OpenAI API,6,12,-6,yes
-2026-12-11,2026-12-04,Skill,Pandas,4,5,-1,yes
-2026-12-11,2026-12-04,Skill,Prompt engineering,5,11,-6,yes
-2026-12-11,2026-12-04,Skill,PyTorch,3,13,-10,yes
-2026-12-11,2026-12-04,Skill,Python,26,55,-29,yes
-2026-12-11,2026-12-04,Skill,RAG,12,31,-19,yes
-2026-12-11,2026-12-04,Skill,Recommender systems,8,10,-2,yes
-2026-12-11,2026-12-04,Skill,Reinforcement learning,1,0,1,yes
-2026-12-11,2026-12-04,Skill,Responsible AI,9,14,-5,yes
-2026-12-11,2026-12-04,Skill,SQL,15,16,-1,yes
-2026-12-11,2026-12-04,Skill,Snowflake,4,6,-2,yes
-2026-12-11,2026-12-04,Skill,Spark,2,5,-3,yes
-2026-12-11,2026-12-04,Skill,Speech/ASR,0,2,-2,yes
-2026-12-11,2026-12-04,Skill,Statistics,12,13,-1,yes
-2026-12-11,2026-12-04,Skill,TensorFlow,3,14,-11,yes
-2026-12-11,2026-12-04,Skill,Time series,3,5,-2,yes
-2026-12-11,2026-12-04,Skill,Transformers,3,3,0,yes
-2026-12-11,2026-12-04,Skill,Vector databases,6,18,-12,yes
-2026-12-11,2026-12-04,Skill,XGBoost,2,2,0,yes
-2026-12-11,2026-12-04,Skill,scikit-learn,6,6,0,yes
+2026-12-14,2026-12-07,Country,Bahrain,8,1,7,yes
+2026-12-14,2026-12-07,Country,Oman,2,1,1,yes
+2026-12-14,2026-12-07,Country,Pakistan,26,32,-6,yes
+2026-12-14,2026-12-07,Country,Qatar,7,4,3,yes
+2026-12-14,2026-12-07,Country,Saudi Arabia,19,23,-4,yes
+2026-12-14,2026-12-07,Country,UAE,52,49,3,yes
+2026-12-14,2026-12-07,Role type,AI & ML Engineering,41,43,-2,yes
+2026-12-14,2026-12-07,Role type,AI Academia,4,2,2,yes
+2026-12-14,2026-12-07,Role type,"AI Product, Strategy & Leadership",14,12,2,yes
+2026-12-14,2026-12-07,Role type,AI Research & Science,17,19,-2,yes
+2026-12-14,2026-12-07,Role type,AI Solutions & Consulting,16,15,1,yes
+2026-12-14,2026-12-07,Role type,AI Specialist (general),22,19,3,yes
+2026-12-14,2026-12-07,Skill,A/B testing,11,8,3,yes
+2026-12-14,2026-12-07,Skill,AWS,21,26,-5,yes
+2026-12-14,2026-12-07,Skill,Agents,39,59,-20,yes
+2026-12-14,2026-12-07,Skill,Airflow,1,0,1,yes
+2026-12-14,2026-12-07,Skill,Arabic NLP,2,2,0,yes
+2026-12-14,2026-12-07,Skill,Azure,20,25,-5,yes
+2026-12-14,2026-12-07,Skill,C++,2,2,0,yes
+2026-12-14,2026-12-07,Skill,CUDA,1,2,-1,yes
+2026-12-14,2026-12-07,Skill,Computer vision,9,18,-9,yes
+2026-12-14,2026-12-07,Skill,Databricks,3,6,-3,yes
+2026-12-14,2026-12-07,Skill,Deep learning,12,9,3,yes
+2026-12-14,2026-12-07,Skill,Docker,14,14,0,yes
+2026-12-14,2026-12-07,Skill,FastAPI,5,6,-1,yes
+2026-12-14,2026-12-07,Skill,Fine-tuning,5,8,-3,yes
+2026-12-14,2026-12-07,Skill,Flask,0,1,-1,yes
+2026-12-14,2026-12-07,Skill,GCP,17,14,3,yes
+2026-12-14,2026-12-07,Skill,Generative AI,35,44,-9,yes
+2026-12-14,2026-12-07,Skill,Git,10,10,0,yes
+2026-12-14,2026-12-07,Skill,Hugging Face,3,2,1,yes
+2026-12-14,2026-12-07,Skill,Keras,1,1,0,yes
+2026-12-14,2026-12-07,Skill,Kubernetes,11,8,3,yes
+2026-12-14,2026-12-07,Skill,LLMs,37,44,-7,yes
+2026-12-14,2026-12-07,Skill,LangChain,8,13,-5,yes
+2026-12-14,2026-12-07,Skill,LlamaIndex,1,6,-5,yes
+2026-12-14,2026-12-07,Skill,MLOps,18,18,0,yes
+2026-12-14,2026-12-07,Skill,Machine learning,38,43,-5,yes
+2026-12-14,2026-12-07,Skill,NLP,10,13,-3,yes
+2026-12-14,2026-12-07,Skill,NumPy,6,2,4,yes
+2026-12-14,2026-12-07,Skill,OpenAI API,6,11,-5,yes
+2026-12-14,2026-12-07,Skill,Pandas,10,3,7,yes
+2026-12-14,2026-12-07,Skill,Prompt engineering,6,8,-2,yes
+2026-12-14,2026-12-07,Skill,PyTorch,10,10,0,yes
+2026-12-14,2026-12-07,Skill,Python,45,48,-3,yes
+2026-12-14,2026-12-07,Skill,RAG,23,23,0,yes
+2026-12-14,2026-12-07,Skill,Recommender systems,10,7,3,yes
+2026-12-14,2026-12-07,Skill,Reinforcement learning,2,0,2,yes
+2026-12-14,2026-12-07,Skill,Responsible AI,16,11,5,yes
+2026-12-14,2026-12-07,Skill,SQL,25,14,11,yes
+2026-12-14,2026-12-07,Skill,Snowflake,4,6,-2,yes
+2026-12-14,2026-12-07,Skill,Spark,2,7,-5,yes
+2026-12-14,2026-12-07,Skill,Speech/ASR,0,2,-2,yes
+2026-12-14,2026-12-07,Skill,Statistics,19,13,6,yes
+2026-12-14,2026-12-07,Skill,TensorFlow,9,11,-2,yes
+2026-12-14,2026-12-07,Skill,Time series,7,4,3,yes
+2026-12-14,2026-12-07,Skill,Transformers,3,2,1,yes
+2026-12-14,2026-12-07,Skill,Vector databases,12,12,0,yes
+2026-12-14,2026-12-07,Skill,XGBoost,2,1,1,yes
+2026-12-14,2026-12-07,Skill,scikit-learn,14,4,10,yes
