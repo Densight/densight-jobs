@@ -14,7 +14,7 @@ period,compared_with,dimension,key,this_period,previous_period,change,comparable
 2026-11,2026-10,Role type,AI Specialist (general),114,99,15,no
 2026-11,2026-10,Skill,A/B testing,74,75,-1,no
 2026-11,2026-10,Skill,AWS,185,176,9,no
-2026-11,2026-10,Skill,Agents,443,371,72,no
+2026-11,2026-10,Skill,Agents,444,371,73,no
 2026-11,2026-10,Skill,Airflow,17,17,0,no
 2026-11,2026-10,Skill,Arabic NLP,10,90,-80,no
 2026-11,2026-10,Skill,Azure,205,238,-33,no
@@ -27,7 +27,7 @@ period,compared_with,dimension,key,this_period,previous_period,change,comparable
 2026-11,2026-10,Skill,FastAPI,50,36,14,no
 2026-11,2026-10,Skill,Fine-tuning,89,77,12,no
 2026-11,2026-10,Skill,Flask,16,7,9,no
-2026-11,2026-10,Skill,GCP,128,133,-5,no
+2026-11,2026-10,Skill,GCP,129,133,-4,no
 2026-11,2026-10,Skill,Generative AI,353,326,27,no
 2026-11,2026-10,Skill,Git,60,53,7,no
 2026-11,2026-10,Skill,Hugging Face,38,35,3,no
