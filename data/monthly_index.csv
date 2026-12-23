@@ -1,4 +1,4 @@
 month,data_quality,new_roles,active_end_of_month,closed_roles,employers_hiring,hiring_index,active_index,new_uae,new_saudi_arabia,new_pakistan,new_qatar,new_kuwait,new_bahrain,new_oman
 2026-10,provisional,604,297,383,398,,,318,124,124,24,5,3,6
-2026-11,complete,710,347,613,543,100.0,100.0,357,115,163,35,15,17,8
-2026-12,in_progress,346,740,0,408,,,169,66,84,14,1,9,3
+2026-11,complete,710,351,656,543,100.0,100.0,357,115,163,35,15,17,8
+2026-12,in_progress,403,754,0,417,,,198,76,93,21,2,10,3
